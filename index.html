@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <p>todey we will start from basic html</p>
+
+    <h1>this is the heading 1</h1>
+    <h2>this is the heading 2</h2>
+    <h3>this is the heading 3</h3>
+    <h4>this is the heading 4</h4>
+    <h5>this is the heading 5</h5>
+    <h6>this is the heading 6</h6>
+
+    <br>
+
+    <form action="">
+        <label for="">first name</label>
+        <input type="text"><br>
+        <label for="">last name</label>
+        <input type="text"><br>
+        
+
+        <label for="">gender</label>
+        <input type="radio" name="gender">
+        <label for="">male</label>
+        <input type="radio" name="gender">
+        <label for="">female</label>
+        <input type="radio" name="gender">
+        <label for="">others</label><br>
+
+        <label for="">employee id</label>
+        <input type="password"><br><br>
+        <label for="">designations</label>
+        <input type="text"></input><br>
+        <label for="">phone number</label>
+        <input type="text"></input><br>
+
+
+        <input type="submit" value="submit">
+    </form>
+
+    <br>
+
+    <h1>------------------------------------</h1>
+
+    <form action="">
+        <label for="">first name</label>
+        <input type="text"><br>
+        <label for="">last name</label>
+        <input type="text"><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required><br>
+
+        <label for="">gender</label><br>
+        <input type="radio" name="gender">
+        <label for="">male</label><br>
+        <input type="radio" name="gender">
+        <label for="">female</label><br>
+        <input type="radio" name="gender">
+        <label for="">others</label><br>
+
+        <label for="">e mail:</label>
+        <input type="text"><br>
+
+
+        <label for="">use facebook</label>
+        <input type="radio" name="gender"><br>
+        <label for="">use twitter</label>
+        <input type="radio" name="gender"><br>
+
+        <input type="submit" value="submit">
+
+
+
+
+        <br>
+        <h1>---------------------------------</h1>
+
+        <h2>Registration Form</h2>
+
+        <form>
+
+            <label for="">first name</label>
+            <input type="text"><br>
+            <label for="">last name</label>
+            <input type="text"><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br>
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label><br>
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label><br><br>
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="0" required><br><br>
+            <label for="">preferences:</label><br>
+            <input type="radio" name="preferences">
+            <label for="">TECH</label><br>
+            <input type="radio" name="preferences">
+            <label for="">GAMES</label><br>
+            <input type="radio" name="preferences">
+            <label for="">OCCUPATIONS</label><br>
+            <input type="radio" name="preferences">
+            <label for="">WATER COLOUR</label><br>
+            </select><br><br>
+            <label for="occupation">Select Occupation:</label>
+            <select id="occupation" name="occupation">
+                <option value="student">Student</option>
+                <option value="non-student">Non-Student</option>
+                <option value="other">Other</option>
+            </select>
+            <br>
+            <button type="submit">Submit</button>
+            <br>
+
+
+            <input type="submit" value="Register">
+        </form>
+</body>
+
+</html>
+
+</form>
+
+
+<head>
+    <title>Box Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .header,
+        .footer {
+            background: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 5px;
+            font-size: 2px;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            min-height: 3px;
+        }
+
+        .left,
+        .right {
+            background: #2196F3;
+            color: white;
+            width: 2%;
+            padding: 5px;
+            text-align: center;
+            font-size: 1px;
+            font-weight: bold;
+            box-sizing: border-box;
+        }
+
+        .body {
+            background: #f1f1f1;
+            flex-grow: 1;
+            padding: 5px;
+            text-align: center;
+            font-size: 1px;
+            font-weight: bold;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">Header</div>
+
+    <div class="container">
+        <div class="left">Left</div>
+        <div class="body">Body</div>
+        <div class="right">Right</div>
+    </div>
+
+    <div class="footer">Footer</div>
+
+
+
+</body>
+
+</html>
